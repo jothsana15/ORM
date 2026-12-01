@@ -49,6 +49,9 @@ admin.site.register(car,caradmin)
 ```
 # OUTPUT
 
+![alt text](<Screenshot 2026-12-01 225302.png>)
+
+![alt text](<Screenshot 2026-12-01 212819.png>)
 
 
 # RESULT
